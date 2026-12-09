@@ -255,6 +255,7 @@ export const plattformen = [
       abstandUnten: 10,
     },
     fach: 'spielen',
+    freigabe: 'schach',
     status: 'live',
   },
   {
