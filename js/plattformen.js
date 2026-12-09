@@ -31,6 +31,7 @@ export const faecher = [
   { id: 'mathe', name: 'Mathe', farbe: '#8fd0ff' },
   { id: 'deutsch', name: 'Deutsch', farbe: '#ff9d8a' },
   { id: 'medien', name: 'KI und Medien', farbe: '#f3d79a' },
+  { id: 'spielen', name: 'Spielen & Denken', farbe: '#a8e6c8' },
 ];
 
 export const plattformen = [
@@ -239,6 +240,21 @@ export const plattformen = [
     },
     fach: 'medien',
     freigabe: 'flaschenpost',
+    status: 'live',
+  },
+  {
+    id: 'seepferdchen-schach',
+    name: 'Seepferdchen-Schach',
+    beschreibung: 'Schach – ohne Anmeldung',
+    url: 'https://setsna.github.io/seepferdchen-schach/',
+    bild: {
+      webp: 'assets/stationen/seepferdchen-schach.webp',
+      png: 'assets/stationen/seepferdchen-schach.png',
+      alt: 'Ein Seepferdchen umarmt auf einem Schachbrett am Meeresgrund einen weißen Springer, daneben liegen Bauern und ein Turm im Sand.',
+      hoehe: 720,
+      abstandUnten: 10,
+    },
+    fach: 'spielen',
     status: 'live',
   },
   {
