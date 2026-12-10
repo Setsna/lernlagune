@@ -275,6 +275,22 @@ export const plattformen = [
     status: 'live',
   },
   {
+    id: 'muschelcode',
+    name: 'Muschelcode',
+    beschreibung: 'Programmieren – ohne Anmeldung',
+    url: 'https://setsna.github.io/muschelcode/',
+    bild: {
+      webp: 'assets/stationen/muschelcode.webp',
+      png: 'assets/stationen/muschelcode.png',
+      alt: 'Eine fröhliche Roboter-Schildkröte mit Stirnlampe schwimmt über einen Pfad aus Karten mit Pfeilen im Sand zu einer leuchtenden Muschel.',
+      hoehe: 720,
+      abstandUnten: 45,
+    },
+    fach: 'spielen',
+    freigabe: 'muschelcode',
+    status: 'live',
+  },
+  {
     id: 'neue-station',
     name: 'Neue Station',
     beschreibung: 'taucht bald auf',
