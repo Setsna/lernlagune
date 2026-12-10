@@ -286,7 +286,7 @@ export const plattformen = [
       hoehe: 720,
       abstandUnten: 45,
     },
-    fach: 'spielen',
+    fach: 'medien',
     freigabe: 'muschelcode',
     status: 'live',
   },
