@@ -259,6 +259,21 @@ export const plattformen = [
     status: 'live',
   },
   {
+    id: 'fischtrio',
+    name: 'Fischtrio',
+    beschreibung: 'Logikspiel – ohne Anmeldung',
+    url: 'https://setsna.github.io/fischtrio/',
+    bild: {
+      webp: 'assets/stationen/fischtrio.webp',
+      png: 'assets/stationen/fischtrio.png',
+      alt: 'Ein roter Fisch, ein gelber Seestern und eine blaue Qualle liegen zusammen im Sand am Meeresgrund und schauen sich drei kleine Karten mit Meerestieren an.',
+      hoehe: 720,
+      abstandUnten: 45,
+    },
+    fach: 'spielen',
+    status: 'live',
+  },
+  {
     id: 'neue-station',
     name: 'Neue Station',
     beschreibung: 'taucht bald auf',
