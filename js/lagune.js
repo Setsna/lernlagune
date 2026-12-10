@@ -1,4 +1,4 @@
-import { faecher, plattformen } from './plattformen.js?v=13';
+import { faecher, plattformen } from './plattformen.js?v=14';
 
 const ort = document.getElementById('stationen');
 

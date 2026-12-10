@@ -271,6 +271,7 @@ export const plattformen = [
       abstandUnten: 45,
     },
     fach: 'spielen',
+    freigabe: 'fischtrio',
     status: 'live',
   },
   {
