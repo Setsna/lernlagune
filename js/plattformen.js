@@ -282,7 +282,7 @@ export const plattformen = [
     bild: {
       webp: 'assets/stationen/korallenkette.webp',
       png: 'assets/stationen/korallenkette.png',
-      alt: 'Eine rote Krabbe, eine grüne Schildkröte und ein kleiner blauer Wal liegen im Sand am Meeresgrund vor einer Reihe aus fünf Spielsteinen mit roten Meerestieren, eine fröhliche orange Koralle jubelt daneben.',
+      alt: 'Eine fröhliche lila Krake legt auf einem Felsen im Korallenriff den letzten Spielstein in eine leuchtende Reihe aus fünf blauen Meerestieren, eine orange Koralle jubelt daneben.',
       hoehe: 720,
       abstandUnten: 45,
     },
