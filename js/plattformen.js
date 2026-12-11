@@ -275,6 +275,22 @@ export const plattformen = [
     status: 'live',
   },
   {
+    id: 'korallenkette',
+    name: 'Korallenkette',
+    beschreibung: 'Legespiel – ohne Anmeldung',
+    url: 'https://setsna.github.io/korallenkette/',
+    bild: {
+      webp: 'assets/stationen/korallenkette.webp',
+      png: 'assets/stationen/korallenkette.png',
+      alt: 'Eine rote Krabbe, eine grüne Schildkröte und ein kleiner blauer Wal liegen im Sand am Meeresgrund vor einer Reihe aus fünf Spielsteinen mit roten Meerestieren, eine fröhliche orange Koralle jubelt daneben.',
+      hoehe: 720,
+      abstandUnten: 45,
+    },
+    fach: 'spielen',
+    freigabe: 'korallenkette',
+    status: 'live',
+  },
+  {
     id: 'muschelcode',
     name: 'Muschelcode',
     beschreibung: 'Programmieren – ohne Anmeldung',
