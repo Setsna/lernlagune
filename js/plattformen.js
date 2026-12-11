@@ -245,7 +245,7 @@ export const plattformen = [
   {
     id: 'seepferdchen-schach',
     name: 'Seepferdchen-Schach',
-    beschreibung: 'Schach – ohne Anmeldung',
+    beschreibung: 'Schach',
     url: 'https://setsna.github.io/seepferdchen-schach/',
     bild: {
       webp: 'assets/stationen/seepferdchen-schach.webp',
@@ -261,7 +261,7 @@ export const plattformen = [
   {
     id: 'fischtrio',
     name: 'Fischtrio',
-    beschreibung: 'Logikspiel – ohne Anmeldung',
+    beschreibung: 'Logikspiel',
     url: 'https://setsna.github.io/fischtrio/',
     bild: {
       webp: 'assets/stationen/fischtrio.webp',
@@ -277,7 +277,7 @@ export const plattformen = [
   {
     id: 'korallenkette',
     name: 'Korallenkette',
-    beschreibung: 'Legespiel – ohne Anmeldung',
+    beschreibung: 'Legespiel',
     url: 'https://setsna.github.io/korallenkette/',
     bild: {
       webp: 'assets/stationen/korallenkette.webp',
@@ -293,7 +293,7 @@ export const plattformen = [
   {
     id: 'muschelcode',
     name: 'Muschelcode',
-    beschreibung: 'Programmieren – ohne Anmeldung',
+    beschreibung: 'Programmieren',
     url: 'https://setsna.github.io/muschelcode/',
     bild: {
       webp: 'assets/stationen/muschelcode.webp',
